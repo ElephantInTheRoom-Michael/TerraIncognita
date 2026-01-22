@@ -33,3 +33,10 @@ All Rights Reserved
 
 Copyright © 2026 by Michael Taylor
 ```
+
+## Development Flow Setup
+
+Labels should be added to issues when appropriate. Use all of the default GitHub labels. In addition, add
+the following label names, descriptions, and colors:
+
+- bite size (Issues expected to take about 1-2 hours to complete) #73c92b
