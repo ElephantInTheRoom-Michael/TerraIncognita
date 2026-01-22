@@ -1,0 +1,35 @@
+---
+draft: true
+
+title: GitHub
+---
+
+# Repository Setup
+
+Instructions to setup a newly created repository.
+
+## License
+
+Licenses I generally use are The Unlicense, Creative Commons license, and reserving all rights.
+
+The Unlicense can be added by GitHub when creating a new respository. This is what to use for most 
+code that I don't mind sharing.
+
+I use Creative Commons licenses for projects that are writing, art, or other creative focused things. Not for code. 
+If at all possible, split code and creative parts into separate repositories when a project needs both.
+
+Manually add the following to the LICENSE file and change contents in `<>` to use a Creative Commons license:
+
+```
+[<Repo name>](<Repo link>)
+© 2026 by [Michael Taylor](https://github.com/ElephantInTheRoom-Michael)
+is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+```
+
+For things like apps and games, or anything that doesn't have sharing value can be just copyrighted:
+
+```
+All Rights Reserved
+
+Copyright © 2026 by Michael Taylor
+```
